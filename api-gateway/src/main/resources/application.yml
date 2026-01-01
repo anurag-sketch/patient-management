@@ -1,0 +1,32 @@
+server:
+  port: 4004
+
+spring:
+  application:
+    name: api-gateway
+
+  cloud:
+    gateway:
+      routes:
+        #        LocalHost:4004/auth/login
+        # API Gateway :- auth-service:4005/login
+        - id: auth-service
+          uri: http://auth-service:4005
+          predicates:
+            - Path=/auth/**
+          filters:
+            - StripPrefix=1
+
+#        - id: patient-service-actuator
+#          uri: http://host.docker.internal:4000
+#          predicates:
+#            - Path=/actuator/**
+
+
+        - id: patient-service
+          uri: http://patient-service:4000
+          predicates:
+            - Path=/api/patients/**
+          filters:
+            - StripPrefix=1
+            - JwtValidation
