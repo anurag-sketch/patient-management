@@ -19,6 +19,11 @@ Key goals:
 
 ---
 
+## Architecture
+
+<img width="891" height="561" alt="Untitled Diagram drawio" src="https://github.com/user-attachments/assets/a4c4a9dc-1290-4658-b3c0-b618e15c1829" />
+
+
 ## Microservices
 
 ### 1️⃣ API Gateway
