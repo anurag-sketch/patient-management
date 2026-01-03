@@ -1,4 +1,4 @@
-# Healthcare Microservices Platform
+# PulseCare - Distributed HealthCare Microservices System
 
 A **production-style, event-driven microservices architecture** built using **Spring Boot**, **Kafka**, **gRPC**, **Docker**, **Prometheus**, and **Grafana**.  
 This project simulates a real-world healthcare backend with **secure authentication**, **asynchronous communication**, and **end-to-end observability**.
